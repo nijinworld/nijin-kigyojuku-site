@@ -40,6 +40,17 @@ const fileFor = p => path.join(OUT, 'html', p === '/' ? 'index' : p, 'index.html
     for (const r of rows) { const p = norm(r.link); if (!p) continue; if (ep === 'posts' || ep === 'pages') meta.ids[r.id] = p; if (ep !== 'users' && r.count === 0) continue; queue.add(p); }
     console.log('API', ep, rows.length);
   }
+  // 1b) サイトマップ（API が止められているサイトでも、公開中のページを全部知るため）
+  for (const sm of ['/wp-sitemap.xml', '/sitemap_index.xml', '/sitemap.xml']) {
+    const todo = [sm], doneSm = new Set();
+    while (todo.length) {
+      const u = todo.shift(); if (doneSm.has(u)) continue; doneSm.add(u);
+      const r = await get(ORIGIN + u); if (!r || r.status !== 200) continue;
+      const x = await r.text();
+      for (const m of x.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) { const p = norm(m[1].replace(/&amp;/g, '&')); if (!p) continue; if (/\.xml$/.test(p)) todo.push(p); else queue.add(p); }
+    }
+  }
+  console.log('seeds', queue.size);
   // 2) ページをたどる（リンクから新しいページを見つけたら足す）
   const seen = new Set(), assets = new Set();
   let wave = [...queue];
@@ -62,6 +73,7 @@ const fileFor = p => path.join(OUT, 'html', p === '/' ? 'index' : p, 'index.html
       const h = await r.text();
       const out = fileFor(p); fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, h);
       meta.pages.push(p);
+      { const m = h.match(/rel=['"]shortlink['"][^>]*href=['"][^'"]*[?&](?:p|page_id)=(\d+)/) || h.match(/<body[^>]*class=["'][^"']*\b(?:postid|page-id)-(\d+)\b/); if (m && !meta.ids[m[1]]) meta.ids[m[1]] = p; }
       for (const m of h.matchAll(/(?:href|src|data-src|poster|action)=["']([^"']+)["']/g)) found(m[1], next);
       for (const m of h.matchAll(/content=["'](https?:\/\/[^"'\s]+)["']/g)) found(m[1], next);
       for (const m of h.matchAll(/(?:srcset|data-srcset)=["']([^"']+)["']/g)) for (const part of m[1].split(',')) found(part.trim().split(/\s+/)[0], next);

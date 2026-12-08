@@ -23,6 +23,7 @@
 | `tools/gen-sitemap.cjs` | サイトマップ（sitemap.xml・robots.txt）を作り直す |
 | `tools/new-post.cjs` | 新しい記事を1本足す（ページを作り、一覧に足し、サイトマップとチェックまで） |
 | `tools/preview-server.cjs` | 自分のパソコンで見る（http://localhost:8790/） |
+| `tools/sync-from-wordpress.cjs` | 引っ越しのあいだ、WordPress の中身をもう一度まるごと写す |
 | `tools/migrate-*.cjs` | WordPress から移したときの道具（1回だけ使ったもの） |
 | `cloudbuild.yaml` | 本番（Cloud Run：nijin-kigyojuku-site）に出す手順 |
 
@@ -45,7 +46,6 @@
 ## 引っ越しのあいだ（WordPress がまだ残っているあいだ）
 WordPress に新しい記事が出たら、もう一度まるごと写せます（ドメインを Cloud Run に向けたあとは使えません）：
 ```
-node tools/migrate-crawl-wordpress.cjs <ホスト名> <一時フォルダ>
-node tools/migrate-build-from-wordpress.cjs <ホスト名> <一時フォルダ> .
-node tools/gen-sitemap.cjs && node tools/check-site.cjs
+node tools/sync-from-wordpress.cjs
 ```
+写す → 静的サイトに作り変え → 採用サイトの画像の直し（tools/after-sync-*.cjs）→ サイトマップ → 点検、まで 1 回で動きます。
