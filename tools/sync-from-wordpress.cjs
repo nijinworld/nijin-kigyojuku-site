@@ -15,5 +15,6 @@ try {
   run('migrate-build-from-wordpress.cjs', [HOSTNAME, TMP, ROOT]);
   for (const f of fs.readdirSync(__dirname).filter(f => /^after-sync-.*\.cjs$/.test(f)).sort()) run(f, []);
   run('gen-sitemap.cjs', []);
+  run('gen-feed.cjs', []); // RSS（/feed/）も作り直す（2026-12-09）
   run('check-site.cjs', []);
 } finally { fs.rmSync(TMP, { recursive: true, force: true }); }
