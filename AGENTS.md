@@ -22,7 +22,8 @@
 3. 応募・エントリーのボタンは `https://studio.nijin.app/recruit/apply?job=internal-entrepreneur&utm_source=kigyojuku.nijin.co.jp&utm_medium=…&utm_campaign=…` に向ける。`utm_source`・`utm_medium`・`utm_campaign`・`utm_content` は消さない（どのページから応募があったかの記録に使っています）。
 4. Google アナリティクスのタグ（`googletagmanager.com/gtag/js?id=G-WN4D3LMW3C` と `gtag('config', 'G-WN4D3LMW3C')`）は消さない。新しいページにも必ず入れる。
 5. ページを新しく作るとき・題名を変えるときは、`<title>`・`<meta name="description">`・`<link rel="canonical">`・OGP（`og:title`・`og:description`・`og:url`・`og:image`）・構造化データ（`application/ld+json`）を、そのページに合わせて全部そろえる。canonical と og:url は `https://kigyojuku.nijin.co.jp/<スラッグ>/`。
-6. 新しいページ・記事を足したり消したりしたら、`node tools/gen-sitemap.cjs` でサイトマップを作り直し、その記事が出るべき一覧（トップの新着・カテゴリの一覧）にも足す。
+6. 新しいページ・記事を足したり消したりしたら、`node tools/gen-sitemap.cjs` でサイトマップを、`node tools/gen-feed.cjs` で RSS（`site/feed.xml`・/feed/）を作り直し、その記事が出るべき一覧（トップの新着・カテゴリの一覧）にも足す。
+   新しい記事（コラム）は `node tools/new-post.cjs <入力.json>` で足す（ページ・一覧・サイトマップ・チェックまでまとめて。使い方は README の「新しい記事を足す」）。
 7. スラッグ（住所）を変えたり、ページを消したりしたら、`nginx/redirects.conf` に「古い住所 → 新しい住所」を足す（検索から来る人が迷子にならないように）。
 8. 子ども・保護者・応募者の名前やメールアドレス、写真の使用許可が取れていない写真は載せない。
 9. パスワード・APIキー・トークンは、このリポジトリに絶対に入れない（このリポジトリは公開されています）。
