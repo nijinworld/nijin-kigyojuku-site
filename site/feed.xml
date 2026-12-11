@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Wed, 09 Dec 2026 10:16:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:32:00 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>メタバースの学校で起業するには？校舎の作り方・費用・子どもの安全の守り方</title>
+<link>https://kigyojuku.nijin.co.jp/metaverse-school-kigyo/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/metaverse-school-kigyo/</guid>
+<pubDate>Fri, 11 Dec 2026 13:32:00 +0000</pubDate>
+
+<description>メタバースの学校で起業する手順を解説。不登校の子が家から通える居場所をつくるには、校舎の選び方と間取り、1日と1週間の流れ、子どもを守る5つの約束、費用と月謝の考え方、出席扱いの伝え方を先に決めます。NIJINアカデミーの例も紹介。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-metaverse-school-kigyo.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>教育のオンラインコミュニティで起業する手順｜月額の決め方と先生の注意点</title>
 <link>https://kigyojuku.nijin.co.jp/online-community-kyoiku/</link>
@@ -178,15 +187,6 @@
 
 <description>社会起業家とは、社会課題をビジネスの手法で解く人のこと。社会起業家をめざす人へ、経済産業省の3つの要件、ふつうの起業家やNPOとのちがい、日本の例、必要な6つの力、なり方の5ステップを、公的な資料をもとにやさしく解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakai-kigyoka-towa.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>教師の講演の仕事を始めるには？呼ばれるまでの道・兼業のルール・謝礼</title>
-<link>https://kigyojuku.nijin.co.jp/kyoshi-koen/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/kyoshi-koen/</guid>
-<pubDate>Wed, 02 Dec 2026 13:22:55 +0000</pubDate>
-
-<description>教師の講演の仕事を始めたい先生へ。研修や保護者向けなど6つの場、講師として呼ばれるまでの5段階、公立の先生の兼業の許可・承認の手続き、自治体の謝礼の基準と源泉徴収、事業に育てる道まで、公的な資料で確かめた範囲でまとめました。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-kyoshi-koen.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
