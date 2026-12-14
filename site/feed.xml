@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Sun, 13 Dec 2026 08:25:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:29:23 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>放課後等デイサービスの開業ガイド｜要件・指定申請・資金と児発管の確保</title>
+<link>https://kigyojuku.nijin.co.jp/houkago-day-kaigyo/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/houkago-day-kaigyo/</guid>
+<pubDate>Mon, 14 Dec 2026 08:29:23 +0000</pubDate>
+
+<description>放課後等デイサービスの開業に要る法人格・人員と設備の基準、児童発達支援管理責任者の要件、指定申請の流れと期間、給付費と利用者負担、令和6年度の報酬改定、資金の考え方、総量規制とこども性暴力防止法を法令と自治体の手引きで解説。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-houkago-day-kaigyo.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>民間学童の開業ガイド｜届出・補助金・費用・職員の基準と始め方を解説</title>
 <link>https://kigyojuku.nijin.co.jp/minkan-gakudo-kigyo/</link>
@@ -108,15 +117,6 @@
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakaiteki-kigyo-hojinkaku.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>B Corp認証とは？しくみ・新基準・費用と日本での取り方をやさしく解説</title>
-<link>https://kigyojuku.nijin.co.jp/b-corp/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/b-corp/</guid>
-<pubDate>Thu, 03 Dec 2026 08:26:23 +0000</pubDate>
-
-<description>B Corp認証とは、非営利団体B Labが社会・環境への取り組みを確かめた会社に出す国際認証です。2025年発表の新しい基準の7つのテーマ、取得の流れ、費用の考え方、5年の更新、日本の認証企業の例まで公式情報で解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-b-corp.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
 <title>インパクトスタートアップの事例｜教育・子ども・地域の日本の5社に学ぶ</title>
 <link>https://kigyojuku.nijin.co.jp/impact-startup-jirei/</link>
 <guid isPermaLink="true">https://kigyojuku.nijin.co.jp/impact-startup-jirei/</guid>
@@ -153,15 +153,6 @@
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-tsushinsei-setsuritsu.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>ゼブラ企業とは？ユニコーンとのちがい・国の取り組み・教育での始め方</title>
-<link>https://kigyojuku.nijin.co.jp/zebra-kigyo/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/zebra-kigyo/</guid>
-<pubDate>Wed, 02 Dec 2026 13:22:57 +0000</pubDate>
-
-<description>ゼブラ企業とは、社会課題の解決と経済成長の両立をめざす企業です。ユニコーンとのちがい、中小企業庁のローカル・ゼブラ企業の基本指針と実証事業、融資やインパクト投資などのお金の集め方、教育の事業での生かし方を公式の資料で解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-zebra-kigyo.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
 <title>日本式教育の海外展開とは？EDU-Portニッポンと事業の始め方</title>
 <link>https://kigyojuku.nijin.co.jp/nihonshiki-kyoiku-kaigai/</link>
 <guid isPermaLink="true">https://kigyojuku.nijin.co.jp/nihonshiki-kyoiku-kaigai/</guid>
@@ -187,6 +178,15 @@
 
 <description>政治塾の費用を、女性未来塾・参政党・都民ファースト・神奈川県連・一新塾・松下政経塾の公式案内で確かめて表にしました。無料から年24万円までの幅、懇親会費や党費をふくむ総額の目安、返金の決まりなど払う前の確認点も解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-seijijuku-hiyou.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>社会起業家とは？意味と日本の有名な例・ふつうの起業家との違いを解説</title>
+<link>https://kigyojuku.nijin.co.jp/shakai-kigyoka-towa/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/shakai-kigyoka-towa/</guid>
+<pubDate>Wed, 02 Dec 2026 13:22:56 +0000</pubDate>
+
+<description>社会起業家とは、社会課題をビジネスの手法で解く人のこと。社会起業家をめざす人へ、経済産業省の3つの要件、ふつうの起業家やNPOとのちがい、日本の例、必要な6つの力、なり方の5ステップを、公的な資料をもとにやさしく解説します。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakai-kigyoka-towa.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
