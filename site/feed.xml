@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Mon, 14 Dec 2026 08:29:23 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:29:43 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>一般社団法人の設立の手順と費用｜自分でできる7ステップとNPOとの違い</title>
+<link>https://kigyojuku.nijin.co.jp/ippan-shadan-setsuritsu/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/ippan-shadan-setsuritsu/</guid>
+<pubDate>Wed, 16 Dec 2026 08:29:43 +0000</pubDate>
+
+<description>一般社団法人の設立は、社員2人以上と約11万円の法定費用で、資本金なしでできます。定款の作成から公証役場の認証、法務局の登記までの7つの手順、必要書類、期間、非営利型の税金、NPO法人との違い、教育の事業での使い方を表で解説します。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-ippan-shadan-setsuritsu.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>放課後等デイサービスの開業ガイド｜要件・指定申請・資金と児発管の確保</title>
 <link>https://kigyojuku.nijin.co.jp/houkago-day-kaigyo/</link>
@@ -178,15 +187,6 @@
 
 <description>政治塾の費用を、女性未来塾・参政党・都民ファースト・神奈川県連・一新塾・松下政経塾の公式案内で確かめて表にしました。無料から年24万円までの幅、懇親会費や党費をふくむ総額の目安、返金の決まりなど払う前の確認点も解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-seijijuku-hiyou.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>社会起業家とは？意味と日本の有名な例・ふつうの起業家との違いを解説</title>
-<link>https://kigyojuku.nijin.co.jp/shakai-kigyoka-towa/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/shakai-kigyoka-towa/</guid>
-<pubDate>Wed, 02 Dec 2026 13:22:56 +0000</pubDate>
-
-<description>社会起業家とは、社会課題をビジネスの手法で解く人のこと。社会起業家をめざす人へ、経済産業省の3つの要件、ふつうの起業家やNPOとのちがい、日本の例、必要な6つの力、なり方の5ステップを、公的な資料をもとにやさしく解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakai-kigyoka-towa.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
