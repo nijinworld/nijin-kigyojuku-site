@@ -228,6 +228,8 @@ const minutes = Math.max(1, Math.ceil(EN ? words / 200 : words / 500));
 
 // <head>
 head = sub(head, /<title>[^<]*<\/title>/, () => `<title>${escText(P.title)}</title>`, 'title');
+// 見本が「記事の整理 B」で noindex にした記事でも、新しい記事は必ず検索に出す（12/18：noindex が写って 50dai-kigyo・godo-kaisha-setsuritsu・kabushiki-kaisha-setsuritsu が検索に出なかった）
+head = head.replace(/<meta name=['"]robots['"][^>]*>/i, "<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />");
 head = sub(head, /(<meta name="description" content=")[^"]*(")/, (m, a, b) => a + esc(P.description) + b, 'meta description');
 head = sub(head, /(<link rel="canonical" href=")[^"]*(")/, (m, a, b) => a + pageUrl + b, 'canonical');
 head = sub(head, /(<meta property="og:title" content=")[^"]*(")/, (m, a, b) => a + esc(P.title) + b, 'og:title');
