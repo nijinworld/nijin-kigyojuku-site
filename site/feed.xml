@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Fri, 18 Dec 2026 08:26:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:39:48 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>屋号の決め方｜塾・教室の名前の例32案と使えない言葉・決める前の確認</title>
+<link>https://kigyojuku.nijin.co.jp/yago-kimekata/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/yago-kimekata/</guid>
+<pubDate>Sat, 19 Dec 2026 01:39:48 +0000</pubDate>
+
+<description>屋号の決め方を5つの手順で解説します。塾・教室・スクールの名前の例32案、「大学」「専門学校」など法律で使えない言葉の一覧、会社名・商標・ドメインの無料の調べ方、開業届や口座・インボイスの手続き、あとから変える方法まで分かります。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-yago-kimekata.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>株式会社の設立の手順と費用｜自分でできる7ステップと必要書類を解説</title>
 <link>https://kigyojuku.nijin.co.jp/kabushiki-kaisha-setsuritsu/</link>
@@ -178,15 +187,6 @@
 
 <description>私立学校の設立条件を、学校法人の認可、理事5人以上などの体制、校舎・運動場の面積、自己資金と運用資金の基準に分けて解説。私立学校法・学校教育法と東京都の設置認可基準、二段階審査の流れ、先生が今できる準備までまとめました。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shiritsu-gakko-setsuritsu.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>「通信制高校の設立」は何が必要？広域・狭域の認可とサポート校のちがい</title>
-<link>https://kigyojuku.nijin.co.jp/tsushinsei-setsuritsu/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/tsushinsei-setsuritsu/</guid>
-<pubDate>Wed, 02 Dec 2026 13:22:57 +0000</pubDate>
-
-<description>「通信制高校の設立」に必要なことを、サポート校とのちがい、令和8年度358校・約31万人の数字、広域と狭域の認可のしくみ、生徒80人に教諭等1人などの新しい決まり、設立する側の3つの道まで、文部科学省の資料で解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-tsushinsei-setsuritsu.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
