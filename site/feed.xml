@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Sat, 19 Dec 2026 01:39:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:45:05 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>60代の起業の始め方｜年金・健康保険・融資と、定年後に失敗しない準備</title>
+<link>https://kigyojuku.nijin.co.jp/60dai-kigyo/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/60dai-kigyo/</guid>
+<pubDate>Sun, 20 Dec 2026 08:45:05 +0000</pubDate>
+
+<description>60代の起業を、年金と健康保険から分かりやすく解説します。年金をもらいながら働くしくみ、再雇用とのくらべ方、55歳以上が使える融資、使ってよい金額の出し方、向く仕事の6つの型、先生の兼業の注意、事業の終わり方まで分かります。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-60dai-kigyo.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>屋号の決め方｜塾・教室の名前の例32案と使えない言葉・決める前の確認</title>
 <link>https://kigyojuku.nijin.co.jp/yago-kimekata/</link>
@@ -178,15 +187,6 @@
 
 <description>ソーシャルビジネスとは、社会課題をビジネスの手法で解く事業です。これから始めたい人へ、経済産業省の3つの要件、日本の事例の見方、収益の4つの型、NPO法人との違い、始め方の5ステップを、公的な資料をもとにやさしく解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-social-business-towa.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>私立学校の設立条件とは？学校法人の認可・校地校舎・資金の基準を解説</title>
-<link>https://kigyojuku.nijin.co.jp/shiritsu-gakko-setsuritsu/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/shiritsu-gakko-setsuritsu/</guid>
-<pubDate>Wed, 02 Dec 2026 13:23:25 +0000</pubDate>
-
-<description>私立学校の設立条件を、学校法人の認可、理事5人以上などの体制、校舎・運動場の面積、自己資金と運用資金の基準に分けて解説。私立学校法・学校教育法と東京都の設置認可基準、二段階審査の流れ、先生が今できる準備までまとめました。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shiritsu-gakko-setsuritsu.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
