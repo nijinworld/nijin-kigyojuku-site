@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Mon, 21 Dec 2026 08:19:59 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:27:03 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>創業融資とは？日本政策金融公庫の審査・流れ・必要書類と面談のコツ</title>
+<link>https://kigyojuku.nijin.co.jp/sogyo-yushi/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/sogyo-yushi/</guid>
+<pubDate>Tue, 22 Dec 2026 08:27:03 +0000</pubDate>
+
+<description>創業融資とは何かを、日本政策金融公庫の新規開業・スタートアップ支援資金を中心に解説します。借りられる額と自己資金の目安、相談から入金までの流れと日数、必要書類と創業計画書、面談で聞かれること、制度融資との違いまで分かります。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-sogyo-yushi.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>20代の起業は早い？何から始めるか・貯金なしの進め方と使える融資</title>
 <link>https://kigyojuku.nijin.co.jp/20dai-kigyo/</link>
@@ -178,15 +187,6 @@
 
 <description>社会的企業を始めたい先生や起業を考える人へ。法人格はお金の入り口と決め方で選ぶのが近道です。法人の種類9つを1つの表で比べ、株式会社と法人の違い、公益社団法人と一般社団法人の違い、法人格がない任意団体でできることも解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakaiteki-kigyo-hojinkaku.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>B Corp認証とは？しくみ・新基準・費用と日本での取り方をやさしく解説</title>
-<link>https://kigyojuku.nijin.co.jp/b-corp/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/b-corp/</guid>
-<pubDate>Thu, 03 Dec 2026 08:26:23 +0000</pubDate>
-
-<description>B Corp認証とは、非営利団体B Labが社会・環境への取り組みを確かめた会社に出す国際認証です。2025年発表の新しい基準の7つのテーマ、取得の流れ、費用の考え方、5年の更新、日本の認証企業の例まで公式情報で解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-b-corp.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
