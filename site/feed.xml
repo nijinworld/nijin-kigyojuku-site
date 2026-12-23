@@ -5,9 +5,18 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Tue, 22 Dec 2026 08:27:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:44:56 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>教育フランチャイズとは？種類7つの比較と加盟前に確かめる契約・独立との違い</title>
+<link>https://kigyojuku.nijin.co.jp/kyoiku-franchise/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/kyoiku-franchise/</guid>
+<pubDate>Wed, 23 Dec 2026 01:44:56 +0000</pubDate>
+
+<description>教育フランチャイズの種類7つ（学習塾・英会話・プログラミング・幼児教室・学童・放デイ・そろばん）を比較します。加盟金・ロイヤルティの確かめ方、契約前の開示項目と中途解約・競業避止、独立との違いと決め方、収支の例まで分かります。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-kyoiku-franchise.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>創業融資とは？日本政策金融公庫の審査・流れ・必要書類と面談のコツ</title>
 <link>https://kigyojuku.nijin.co.jp/sogyo-yushi/</link>
@@ -178,15 +187,6 @@
 
 <description>社会起業家で有名な日本人を知りたい人へ。フローレンスの駒崎弘樹氏、キッズドアの渡辺由美子氏、雨風太陽の高橋博之氏など7つの例を公式サイトをもとに早見表で紹介し、分野別の歩みと共通する5つの点、先生が本業を続けながら始める道をまとめました。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakai-kigyoka-nihon.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>法人の種類9つと社会的企業の法人格の選び方｜株式会社・NPO・社団の違い</title>
-<link>https://kigyojuku.nijin.co.jp/shakaiteki-kigyo-hojinkaku/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/shakaiteki-kigyo-hojinkaku/</guid>
-<pubDate>Thu, 03 Dec 2026 08:26:24 +0000</pubDate>
-
-<description>社会的企業を始めたい先生や起業を考える人へ。法人格はお金の入り口と決め方で選ぶのが近道です。法人の種類9つを1つの表で比べ、株式会社と法人の違い、公益社団法人と一般社団法人の違い、法人格がない任意団体でできることも解説します。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-shakaiteki-kigyo-hojinkaku.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
