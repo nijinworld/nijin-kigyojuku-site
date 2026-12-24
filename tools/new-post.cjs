@@ -155,7 +155,10 @@ for (const c of fs.readdirSync(path.join(ROOT, 'category'))) {
   const f = path.join(ROOT, 'category', c, 'index.html');
   if (!fs.existsSync(f)) continue;
   const h = read(f);
-  cats[c] = { name: ((h.match(/c-pageTitle__inner">([^<]+)/) || [])[1] || '').trim(), id: (h.match(/data-cat-id="(\d+)"/) || [])[1] };
+  // 12/23〜カテゴリのページの見出しが「〇〇の記事一覧」の h1 になったので、そちらからも読む（2026-12-24）
+  const nm = (h.match(/c-pageTitle__inner">([^<]+)/) || [])[1] || (h.match(/<h1[^>]*>([^<]+?)の記事一覧<\/h1>/) || [])[1] || (h.match(/<title>([^｜<]+)｜/) || [])[1] || '';
+  cats[c] = { name: unesc(nm).trim(), id: (h.match(/data-cat-id="(\d+)"/) || [])[1] };
+  if (!cats[c].name) fail(`カテゴリ ${c} の名前が読めません（カテゴリのページの形が変わった？）`);
 }
 let maxId = 0;
 const jaPosts = [];
