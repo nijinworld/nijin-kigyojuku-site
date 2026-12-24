@@ -288,6 +288,19 @@ if (!EN) {
 }
 h = head + rest;
 
+// よくある質問の構造化データ（kjk-faq-schema・12/23〜）：見本のものは写さず、新しい本文の kjc-faq の Q&A から作り直す（2026-12-24）
+{
+  const faqRe = /<script type="application\/ld\+json" class="kjk-faq-schema">[\s\S]*?<\/script>\s*/;
+  if (faqRe.test(h)) {
+    const strip = s => s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
+    const qa = [...P.body.matchAll(/<details><summary>([\s\S]*?)<\/summary><div>([\s\S]*?)<\/div><\/details>/g)]
+      .map(m => ({ '@type': 'Question', name: strip(m[1]), acceptedAnswer: { '@type': 'Answer', text: strip(m[2]) } })).filter(q => q.name && q.acceptedAnswer.text);
+    const js = qa.length ? JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', '@id': pageUrl + '#faq', url: pageUrl, mainEntity: qa }).replace(/</g, '\\u003c') : '';
+    const keep = (h.match(faqRe)[0].match(/\s*$/) || [''])[0];
+    h = h.replace(faqRe, () => js ? `<script type="application/ld+json" class="kjk-faq-schema">${js}</script>${keep}` : '');
+  }
+}
+
 // 見本のものが残っていないか（本文・サイドバー・フッターは、ほかの記事への案内があってよいので外して見る）
 {
   const r2 = postContentRange(h);
