@@ -29,3 +29,5 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${HOST}/sitemap.xml\n`);
 console.log('sitemap', rows.length, 'pages');
+// 記事の「更新日」も article:modified_time にそろえる（2026-12-24）
+console.log('更新日をそろえたページ', require('./sync-modified-date.cjs').sync());
