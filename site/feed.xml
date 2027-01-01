@@ -5,9 +5,36 @@
 <atom:link href="https://kigyojuku.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 <link>https://kigyojuku.nijin.co.jp/</link>
 <description>教育から世界を照らす</description>
-<lastBuildDate>Tue, 29 Dec 2026 08:23:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 03:38:31 +0000</lastBuildDate>
 <language>ja</language>
 <image><url>https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/11/nijin-site-icon-150x150.png</url><title>星野起業塾｜教育課題を仕組みから解決するアントレプレナー養成</title><link>https://kigyojuku.nijin.co.jp/</link><width>32</width><height>32</height></image>
+<item>
+<title>リスキリング事業で起業するには？5つの型と国の制度・価格・集め方</title>
+<link>https://kigyojuku.nijin.co.jp/reskilling-business/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/reskilling-business/</guid>
+<pubDate>Fri, 01 Jan 2027 03:38:31 +0000</pubDate>
+
+<description>リスキリング事業で起業したい先生・元先生へ。法人研修・個人向け講座・オンライン・国の制度の対象講座・自治体の委託の5つの型を比べ、経済産業省の事業や人材開発支援助成金・教育訓練給付の要件、始め方7手順、価格と集め方を解説します。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2027-01/kjk-thumb3-reskilling-business.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>教育格差のビジネスとは？解決する事業の7つの型とお金の回し方・始め方</title>
+<link>https://kigyojuku.nijin.co.jp/kyoiku-kakusa-business/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/kyoiku-kakusa-business/</guid>
+<pubDate>Fri, 01 Jan 2027 03:38:13 +0000</pubDate>
+
+<description>教育格差のビジネスを始めたい先生・元先生へ。子どもの貧困率や体験格差を国の調査で確かめ、学習支援・オンライン・体験など事業の7つの型と、寄付・自治体・企業・受益者を組み合わせるお金の回し方、始め方6手順、成果の測り方を解説します。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2027-01/kjk-thumb3-kyoiku-kakusa-business.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>企業連携の教育プログラムの作り方｜5つの型とお金の流れ・提案書のコツ</title>
+<link>https://kigyojuku.nijin.co.jp/kigyo-renkei-kyoiku/</link>
+<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/kigyo-renkei-kyoiku/</guid>
+<pubDate>Fri, 01 Jan 2027 03:38:05 +0000</pubDate>
+
+<description>企業連携の教育プログラムを事業にしたい先生・元先生へ。出前授業・教材の共同開発・探究学習の伴走・職場体験・協賛の5つの型をお金の流れで比べ、連携の深さの3段階、値段の決め方、始め方7手順、企業への提案書の中身を解説します。</description>
+<enclosure url="https://kigyojuku.nijin.co.jp/images/2027-01/kjk-thumb3-kigyo-renkei-kyoiku.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>自治体連携の教育事業の始め方｜7つの型の比較と予算・契約・提案書のコツ</title>
 <link>https://kigyojuku.nijin.co.jp/jichitai-renkei-kyoiku/</link>
@@ -81,12 +108,12 @@
 <enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-sogyo-yushi.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>20代の起業は早い？何から始めるか・貯金なしの進め方と使える融資</title>
+<title>20代の起業は早い？割合・費用・失敗の数字と貯金なしで始める5手順</title>
 <link>https://kigyojuku.nijin.co.jp/20dai-kigyo/</link>
 <guid isPermaLink="true">https://kigyojuku.nijin.co.jp/20dai-kigyo/</guid>
 <pubDate>Mon, 21 Dec 2026 08:19:59 +0000</pubDate>
 
-<description>20代の起業は早いのか、公的な調査の割合から答えます。貯金や実績が少ないときの始め方5ステップ、始めやすい仕事の6つの型、35歳未満が使える融資、会社員のうちに確かめる税金や奨学金、失敗したときのやり直し方まで分かります。</description>
+<description>20代で起業はできます。独立を目指す20代、とくに教育で起業したい人向けに、公的調査の割合・年代別の比較・開業費用・つまずきの原因を表で解説。貯金なしの始め方5ステップ、35歳未満が使える融資、よくある質問もまとめました。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-20dai-kigyo.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
@@ -160,33 +187,6 @@
 
 <description>教育で起業したい先生・保育の経験者へ。学童保育の開業の助成金は、市町村に届け出る放課後児童クラブなら使える場合があります。補助金と融資の種類、開設条件の早見表、自宅で開業する条件、収支の例、今後の見通し、8つの手順を解説します。</description>
 <enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-minkan-gakudo-kigyo.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>メタバースの学校で起業するには？校舎の作り方・費用・子どもの安全の守り方</title>
-<link>https://kigyojuku.nijin.co.jp/metaverse-school-kigyo/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/metaverse-school-kigyo/</guid>
-<pubDate>Fri, 11 Dec 2026 13:32:00 +0000</pubDate>
-
-<description>メタバースの学校で起業する手順を解説。不登校の子が家から通える居場所をつくるには、校舎の選び方と間取り、1日と1週間の流れ、子どもを守る5つの約束、費用と月謝の考え方、出席扱いの伝え方を先に決めます。NIJINアカデミーの例も紹介。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-metaverse-school-kigyo.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>教育のオンラインコミュニティで起業する手順｜月額の決め方と先生の注意点</title>
-<link>https://kigyojuku.nijin.co.jp/online-community-kyoiku/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/online-community-kyoiku/</guid>
-<pubDate>Wed, 09 Dec 2026 10:16:00 +0000</pubDate>
-
-<description>教育のオンラインコミュニティで起業する手順を解説。オンラインコミュニティを教育の事業にするには、だれの困りごとの場かを決め、場の決まり・月の流れ・続けてもらう仕組みを整えます。月額と通信販売の表示、退会、公務員の先生の決まりも確認。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/images/2026-12/kjk-thumb3-online-community-kyoiku.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>先生のオンライン講座の作り方｜授業を講座に変える5つの手順と公務員の決まり</title>
-<link>https://kigyojuku.nijin.co.jp/sensei-online-kouza/</link>
-<guid isPermaLink="true">https://kigyojuku.nijin.co.jp/sensei-online-kouza/</guid>
-<pubDate>Tue, 08 Dec 2026 08:23:22 +0000</pubDate>
-
-<description>先生のオンライン講座の作り方を5つの手順で解説。まず兼業の手続きと著作権を確かめ、テーマを1つにしぼり、授業の型を講座の章立てに置きかえます。収録の道具、売る場所と手数料、値段の決め方、最初の受講者の集め方までまとめました。</description>
-<enclosure url="https://kigyojuku.nijin.co.jp/wp-content/uploads/2026/12/kjk-thumb3-sensei-online-kouza.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
